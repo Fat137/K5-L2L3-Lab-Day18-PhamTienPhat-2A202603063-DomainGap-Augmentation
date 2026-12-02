@@ -1,0 +1,10 @@
+{
+  "note": "Giữ thu2 và thêm lật ngang 50%: cảnh đường gần đối xứng trái phải nên kỳ vọng recall tăng mà box không sai.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,84 @@
+{
+  "name": "thu4",
+  "seed": 0,
+  "config": {
+    "note": "Person yếu hơn car, nên dán thêm người cắt từ simulator vào bản sao ảnh train thật để tăng mẫu person nhỏ.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "paste_person": 3,
+      "apply_to": "real"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "cpu",
+  "train_seconds": 450,
+  "labels": "c3e2c3d015dc",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 32,
+        "tp": 19,
+        "fp": 6,
+        "ap50": 73.9,
+        "recall": 59.4,
+        "precision": 76.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 68,
+        "fp": 21,
+        "ap50": 67.5,
+        "recall": 62.4,
+        "precision": 76.4
+      },
+      "all": {
+        "support": 141,
+        "tp": 87,
+        "fp": 27,
+        "ap50": 70.7,
+        "recall": 61.7,
+        "precision": 76.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

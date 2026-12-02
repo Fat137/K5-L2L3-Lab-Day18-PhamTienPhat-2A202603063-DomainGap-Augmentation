@@ -1,0 +1,10 @@
+{
+  "note": "Person yếu hơn car, nên dán thêm người cắt từ simulator vào bản sao ảnh train thật để tăng mẫu person nhỏ.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "paste_person": 3, "apply_to": "real"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

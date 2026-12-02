@@ -1,0 +1,10 @@
+{
+  "note": "Đổi phân bố màu ảnh synthetic theo ảnh train thật (hist) để thu hẹp khác biệt màu giữa hai miền.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "style": "hist", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
